@@ -79,16 +79,20 @@ const run = (command: string, args: string[], cwd = REPO_ROOT): void => {
 const logFixtureSummary = (): void => {
   console.log('\nPlayground fixtures loaded.');
   console.log('Organization: Playground');
-  console.log('Password for all accounts: abcd1234\n');
-  console.log('Accounts:');
-  console.log('  admin@clippy.social          (Owner)');
-  console.log('  supervisor@clippy.social   (Supervisor)');
-  console.log('  demo@clippy.social         (Member — use this one for demos)');
-  console.log('  member01@clippy.social … member10@clippy.social (Member)');
   console.log(
-    '  pending01@clippy.social, pending02@clippy.social (pending request)',
+    'Password for all accounts: abcd1234 (override with FIXTURE_PASSWORD)\n',
   );
-  console.log('  rejected01@clippy.social   (rejected request)');
+  console.log('Accounts:');
+  console.log('  testing+admin@clippy.holi.social          (Owner)');
+  console.log('  testing+supervisor@clippy.holi.social   (Supervisor)');
+  console.log(
+    '  testing+demo@clippy.holi.social         (Member — use this one for demos)',
+  );
+  console.log('  testing+001@clippy.holi.social … testing+010@clippy.holi.social (Member)');
+  console.log(
+    '  testing+pending01@clippy.holi.social, testing+pending02@clippy.holi.social (pending request)',
+  );
+  console.log('  testing+rejected01@clippy.holi.social   (rejected request)');
   console.log('\nShifts (weekly, Europe/Berlin):');
   console.log(
     '  Community Support   Mon 08:00–12:00  (all members + demo invited)',
@@ -100,7 +104,10 @@ const logFixtureSummary = (): void => {
     '  Event Assistance    Fri 16:00–20:00  (demo + member05–07 invited)',
   );
   console.log(
-    '\nDemo account also follows the Volunteer Fair event and has 4 more',
+    '\nRequirement form: Personal Information — block with required First name and Last name.',
+  );
+  console.log(
+    'Demo account also follows the Volunteer Fair event and has 4 more',
   );
   console.log('shifts across the next 3 weeks left to discover.');
 };
