@@ -423,12 +423,12 @@ secret_detection:
     - |
       if [ "$CI_COMMIT_BRANCH" = "main" ]; then
         export STABLE_TAG="staging"
-        export NEXT_PUBLIC_API_URL="https://staging.clippy.apis.holi.social"
-        export NEXT_PUBLIC_WEB_URL="https://staging.clippy.holi.social"
+        export NEXT_PUBLIC_API_URL="https://staging.api.clippy.holi.social"
+        export NEXT_PUBLIC_WEB_URL="https://staging.app.clippy.holi.social"
       elif [ "$CI_COMMIT_BRANCH" = "production" ]; then
         export STABLE_TAG="latest"
-        export NEXT_PUBLIC_API_URL="https://clippy.apis.holi.social"
-        export NEXT_PUBLIC_WEB_URL="https://clippy.holi.social"
+        export NEXT_PUBLIC_API_URL="https://api.clippy.holi.social"
+        export NEXT_PUBLIC_WEB_URL="https://app.clippy.holi.social"
       else
         echo "Unsupported branch $CI_COMMIT_BRANCH"; exit 1
       fi

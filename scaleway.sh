@@ -113,8 +113,8 @@ build_frontend() {
   docker buildx build --no-cache --load \
     --platform linux/amd64 \
     -f "$REPO_ROOT/apps/frontend/Dockerfile" \
-    --build-arg NEXT_PUBLIC_WEB_URL="https://staging.clippy.holi.social" \
-    --build-arg NEXT_PUBLIC_API_URL="https://staging.clippy.apis.holi.social" \
+    --build-arg NEXT_PUBLIC_WEB_URL="https://staging.app.clippy.holi.social" \
+    --build-arg NEXT_PUBLIC_API_URL="https://staging.api.clippy.holi.social" \
     -t "$FRONTEND_IMAGE" \
     "$REPO_ROOT"
 }
